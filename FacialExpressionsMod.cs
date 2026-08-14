@@ -14,7 +14,7 @@ namespace FacialExpressionsMod
 {
 public sealed class FacialExpressionMod : MelonMod
 {
-    public const string PluginGuid = "com.keyon.att.facialexpressions";
+    public const string PluginGuid = "com.foxy.att.facialexpressions";
     public const string PluginName = "Facial Expressions Mod";
     public const string PluginVersion = "0.1.0";
 
